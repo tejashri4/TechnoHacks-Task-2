@@ -2,7 +2,7 @@
 * Company:TechnoHacks Solutions Pvt.Ltd.
 * Domain:Python Development Programming.
 * Duration:1 month.
-* Mentor:Sandip Gawali.
+* Mentor:Sandip Gawali.  
 
 # Overview of the Project
 # Project: Create a To-Do List Application
